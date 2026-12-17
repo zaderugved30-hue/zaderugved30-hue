@@ -47,3 +47,18 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&theme=tokyonight&hide_border=true" height="160" />
 </p>
+
+### 🕹️ 2D Code Runner Arcade
+<div align="center">
+  <a href="https://zaderugved30-hue.github.io/2d--code-runner/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/runner-output/runner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/runner-output/runner-light.svg" />
+      <img alt="2D Code Runner Arcade" src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/runner-output/runner-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <br />
+  <a href="https://zaderugved30-hue.github.io/2d--code-runner/" target="_blank">
+    <img src="https://img.shields.io/badge/Play_2D_Code_Runner_Arcade-7C3AED?style=for-the-badge&logo=javascript&logoColor=white" alt="Play 2D Code Runner Arcade" />
+  </a>
+</div>
