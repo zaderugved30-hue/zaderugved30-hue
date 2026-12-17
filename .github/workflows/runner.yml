@@ -1,0 +1,29 @@
+name: Generate 2D Runner Animation
+
+on:
+  schedule:
+    - cron: "0 */24 * * *" # Runs once a day
+  workflow_dispatch: # Allows manual runs
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate 2D runner SVG
+        run: python3 .github/scripts/generate_runner.py
+
+      - name: Push SVG to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
