@@ -8,6 +8,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22C55E&width=435&center=true&lines=Data+Analytics+%26+AI+Enthusiast;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+ML;Building+Real-World+Data+Projects" alt="Typing SVG" />
 </p>
 
+<!-- Contact Badges (Replace the LinkedIn URL with your own) -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rugvedzade@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
 <!-- Contribution Snake Animation -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/github-contribution-grid-snake-dark.svg" />
@@ -32,5 +42,8 @@
 ### 📊 GitHub Analytics
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zaderugved30-hue&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaderugved30-hue&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaderugved30-hue&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" height="160" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&theme=tokyonight&hide_border=true" height="160" />
 </p>
