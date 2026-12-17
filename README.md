@@ -8,22 +8,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22C55E&width=435&center=true&lines=Data+Analytics+%26+AI+Enthusiast;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+ML;Building+Real-World+Data+Projects" alt="Typing SVG" />
 </p>
 
-<!-- Contact Badges (Replace the LinkedIn URL with your own) -->
+<!-- Contact Badges (Gmail Compose link works directly in browser) -->
 <p align="center">
   <a href="https://www.linkedin.com/in/rugved-zade/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:rugvedzade@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rugvedzade@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
-<!-- Contribution Snake Animation -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/github-contribution-grid-snake.svg" />
-</picture>
 
 </div>
 
@@ -48,8 +41,10 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&theme=tokyonight&hide_border=true" height="160" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-light.svg" />
-  <img alt="2d-runner" src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-dark.svg" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-light.svg" />
+    <img alt="2d-runner" src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-dark.svg" width="100%" />
+  </picture>
+</div>
