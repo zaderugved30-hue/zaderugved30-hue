@@ -47,3 +47,9 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&theme=tokyonight&hide_border=true" height="160" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-light.svg" />
+  <img alt="2d-runner" src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/runner-dark.svg" />
+</picture>
