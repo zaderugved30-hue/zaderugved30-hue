@@ -41,11 +41,11 @@
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zaderugved30-hue&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaderugved30-hue&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,vba" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zaderugved30-hue&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&v=2" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaderugved30-hue&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,vba&v=2" height="160" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&theme=tokyonight&hide_border=true" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&theme=tokyonight&hide_border=true&v=2" height="160" />
 </p>
 
 ### 🕹️ 2D Code Runner Arcade
