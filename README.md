@@ -1,14 +1,14 @@
 <div align="center">
 
-<!-- Minimalist Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=150&section=header&text=Rugved%20Zade&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%7C%20SQL%20%7C%20Python%20%7C%20Power%20BI&descAlignY=60&descSize=16" width="100%" />
+<!-- Live Animated Custom Data Analyst Header -->
+<img src="./header.svg" width="100%" alt="Rugved Zade — Data Analyst" />
 
-<!-- Typing SVG -->
+<!-- Live Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22C55E&width=435&center=true&lines=Data+Analytics+%26+AI+Enthusiast;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+ML;Building+Real-World+Data+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=520&lines=Data+Analyst+%7C+SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI;Building+Real-Time+Pipelines+%26+KPI+Engines;Turning+Raw+Data+Into+Decision-Ready+Systems" alt="Typing SVG" />
 </p>
 
-<!-- Contact Badges -->
+<!-- Contact & Live Profile Badges -->
 <p align="center">
   <a href="https://www.linkedin.com/in/rugved-zade/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -16,6 +16,7 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rugvedzade@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=zaderugved30-hue&label=Profile%20Views&color=22C55E&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <!-- Contribution Snake Animation -->
@@ -26,6 +27,8 @@
 </picture>
 
 </div>
+
+---
 
 ### 🚀 Featured Projects
 | Project | What It Solves | Tech Stack |
@@ -39,13 +42,16 @@
   <img src="https://skillicons.dev/icons?i=python,mysql,postgres,linux,git,github,vscode,aws&theme=dark" />
 </p>
 
-### 📊 GitHub Analytics
+### 📊 Live GitHub Analytics
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zaderugved30-hue&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&v=2" height="160" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaderugved30-hue&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,vba&v=2" height="160" />
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&theme=tokyonight&hide_border=true&v=2" height="160" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zaderugved30-hue&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </p>
 
 ### 🕹️ 2D Code Runner Arcade
@@ -62,3 +68,8 @@
     <img src="https://img.shields.io/badge/Play_2D_Code_Runner_Arcade-7C3AED?style=for-the-badge&logo=javascript&logoColor=white" alt="Play 2D Code Runner Arcade" />
   </a>
 </div>
+
+<br />
+
+<!-- Animated Live Wave Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f766e,100:22c55e&height=95&section=footer&text=Built%20with%20Data%20%E2%80%A2%20Powered%20by%20Code&fontSize=16&fontColor=ffffff&animation=twinkling&fontAlignY=72" width="100%" />
