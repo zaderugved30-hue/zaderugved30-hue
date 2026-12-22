@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 18" width="100%" height="18">
+  <defs>
+    <filter id="beamGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .laser-right {
+        stroke: #ff1e2d;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+        stroke-dasharray: 180 820;
+        animation: moveRight 2.8s linear infinite;
+      }
+      .laser-left {
+        stroke: #ff7582;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-dasharray: 140 860;
+        animation: moveLeft 2.8s linear infinite;
+      }
+      @keyframes moveRight {
+        0% { stroke-dashoffset: 1000; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes moveLeft {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 1000; }
+      }
+      .center-node {
+        transform-origin: 500px 9px;
+        animation: pulseNode 2s ease-in-out infinite;
+      }
+      @keyframes pulseNode {
+        0%, 100% { transform: scale(0.85); opacity: 0.7; }
+        50% { transform: scale(1.25); opacity: 1; }
+      }
+    </style>
+  </defs>
+  <line x1="10" y1="9" x2="990" y2="9" stroke="#3f1018" stroke-width="1.5" />
+  <line class="laser-right" x1="10" y1="9" x2="990" y2="9" filter="url(#beamGlow)" />
+  <line class="laser-left" x1="10" y1="9" x2="990" y2="9" filter="url(#beamGlow)" />
+  <polygon class="center-node" points="500,3 508,9 500,15 492,9" fill="#ff1e2d" filter="url(#beamGlow)" />
+</svg>
