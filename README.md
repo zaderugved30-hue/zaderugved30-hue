@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Spider Hero Banner (Red Animated Name + Web Power + Live Background & Border) -->
-<img src="./assets/spider-hero.svg" width="100%" alt="Rugved Zade Spider Banner" />
+<!-- Animated Spider Hero Banner -->
+<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/spider-hero.svg?v=3" width="100%" alt="Rugved Zade Spider Banner" />
 
 <!-- Matching Red Typing SVG -->
 <p align="center">
@@ -19,7 +19,7 @@
 </p>
 
 <!-- Live Red Border Divider -->
-<img src="./assets/red-border.svg" width="100%" alt="Animated Red Border" />
+<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
 
 <!-- Contribution Snake Animation -->
 <picture>
@@ -28,7 +28,7 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<img src="./assets/red-border.svg" width="100%" alt="Animated Red Border" />
+<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
 
 </div>
 
@@ -44,7 +44,7 @@
   <img src="https://skillicons.dev/icons?i=python,mysql,postgres,linux,git,github,vscode,aws&theme=dark" />
 </p>
 
-<img src="./assets/red-border.svg" width="100%" alt="Animated Red Border" />
+<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
 
 ### 📊 GitHub Analytics
 <p align="center">
@@ -55,7 +55,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&background=0d1117&border=ff1e2d&stroke=ff1e2d&ring=ff1e2d&fire=ff4d5a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d5a&sideLabels=ff4d5a&dates=cbd5e1&border_radius=12&v=3" height="160" />
 </p>
 
-<img src="./assets/red-border.svg" width="100%" alt="Animated Red Border" />
+<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
 
 ### 🕹️ 2D Code Runner Arcade
 <div align="center">
