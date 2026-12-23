@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Spider Hero Banner -->
-<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/spider-hero.svg?v=3" width="100%" alt="Rugved Zade Spider Banner" />
+<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/spider-hero.svg?v=4" width="100%" alt="Rugved Zade Spider Banner" />
 
 <!-- Matching Red Typing SVG -->
 <p align="center">
@@ -41,21 +41,25 @@
 
 ### 🛠️ Core Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,linux,git,github,vscode,aws&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,linux,git,github,vscode,aws&theme=dark" alt="Core Tech Stack" />
 </p>
 
-<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
+</p>
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zaderugved30-hue&show_icons=true&bg_color=0d1117&title_color=ff1e2d&icon_color=ff1e2d&text_color=f0f6fc&border_color=ff1e2d&border_radius=12&v=4" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaderugved30-hue&layout=compact&bg_color=0d1117&title_color=ff1e2d&text_color=f0f6fc&border_color=ff1e2d&border_radius=12&hide=jupyter%20notebook,vba&v=3" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zaderugved30-hue&show_icons=true&bg_color=0d1117&title_color=ff1e2d&icon_color=ff1e2d&text_color=f0f6fc&border_color=ff1e2d&border_radius=12&v=4" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaderugved30-hue&layout=compact&bg_color=0d1117&title_color=ff1e2d&text_color=f0f6fc&border_color=ff1e2d&border_radius=12&hide=jupyter%20notebook,vba&v=3" height="160" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&background=0d1117&border=ff1e2d&stroke=ff1e2d&ring=ff1e2d&fire=ff4d5a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d5a&sideLabels=ff4d5a&dates=cbd5e1&border_radius=12&v=3" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaderugved30-hue&background=0d1117&border=ff1e2d&stroke=ff1e2d&ring=ff1e2d&fire=ff4d5a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d5a&sideLabels=ff4d5a&dates=cbd5e1&border_radius=12&v=3" height="160" alt="GitHub Streak" />
 </p>
 
-<img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
+</p>
 
 ### 🕹️ 2D Code Runner Arcade
 <div align="center">
