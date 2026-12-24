@@ -2,12 +2,12 @@ name: Update GitHub Analytics Cards
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # Auto-refreshes every 6 hours for new repos & commits
+    - cron: "0 */6 * * *" # Auto-refreshes every 6 hours
   push:
     branches: [main]
     paths-ignore:
       - "profile/**"
-  workflow_dispatch: # Allows manual one-click refresh from the Actions tab
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,24 +23,169 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: "username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&bg_color=0d1117&border_color=dc143c&title_color=ff2a2a&icon_color=ff2a2a&text_color=e6edf3&ring_color=dc143c"
+          options: "username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&bg_color=0d1117&border_color=ff1e2d&title_color=ff1e2d&icon_color=ff1e2d&text_color=f0f6fc&ring_color=ff1e2d&border_radius=12"
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate Most Used Languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&bg_color=0d1117&border_color=dc143c&title_color=ff2a2a&text_color=e6edf3"
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
+      - name: Generate custom Most Used Languages card (Python + SQL, no VBA/PowerQuery)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p profile
+          python3 - <<'PY'
+          import html
+          import json
+          import os
+          import urllib.request
+
+          TOKEN = os.environ["GH_TOKEN"]
+          USER = os.environ["GH_USER"]
+
+          EXCLUDE = {"vba", "excel vba", "powerquery", "power query", "power query m"}
+          REMAP = {
+              "jupyter notebook": "Python",
+              "plpgsql": "SQL",
+              "tsql": "SQL",
+              "plsql": "SQL",
+              "sql": "SQL",
+          }
+          COLORS = {
+              "Python": "#3572A5",
+              "SQL": "#e38c00",
+              "TypeScript": "#3178c6",
+              "JavaScript": "#f1e05a",
+              "HTML": "#e34c26",
+              "CSS": "#563d7c",
+              "Shell": "#89e051",
+              "Dockerfile": "#384d54",
+              "Java": "#b07219",
+              "C++": "#f34b7d",
+              "C": "#555555",
+              "Go": "#00ADD8",
+          }
+          EXTRA_REPOS = ["tn-cera/FraudSheild"]
+
+          def gh_get(url):
+              req = urllib.request.Request(
+                  url,
+                  headers={
+                      "Authorization": f"Bearer {TOKEN}",
+                      "Accept": "application/vnd.github+json",
+                      "User-Agent": "github-actions-top-langs",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          repos = []
+          try:
+              repos.extend(gh_get(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner"))
+          except Exception as e:
+              print("Owner repos fetch warning:", e)
+
+          try:
+              orgs = gh_get(f"https://api.github.com/users/{USER}/orgs")
+              for org in orgs:
+                  login = org.get("login")
+                  if login:
+                      try:
+                          repos.extend(gh_get(f"https://api.github.com/orgs/{login}/repos?per_page=100"))
+                      except Exception as e:
+                          print(f"Org {login} repos warning:", e)
+          except Exception as e:
+              print("Orgs fetch warning:", e)
+
+          seen = set()
+          lang_urls = []
+          for r in repos:
+              if r.get("fork"):
+                  continue
+              fn = r.get("full_name")
+              lu = r.get("languages_url")
+              if fn and lu and fn not in seen:
+                  seen.add(fn)
+                  lang_urls.append(lu)
+
+          for extra in EXTRA_REPOS:
+              if extra not in seen:
+                  seen.add(extra)
+                  lang_urls.append(f"https://api.github.com/repos/{extra}/languages")
+
+          totals = {}
+          for lu in lang_urls:
+              try:
+                  data = gh_get(lu)
+              except Exception:
+                  continue
+              for lang, byte_count in data.items():
+                  low = lang.strip().lower()
+                  if low in EXCLUDE:
+                      continue
+                  name = REMAP.get(low, lang)
+                  totals[name] = totals.get(name, 0) + int(byte_count)
+
+          grand_total = sum(totals.values())
+          if grand_total == 0:
+              raise SystemExit("No language bytes found after filtering.")
+
+          items = sorted(totals.items(), key=lambda x: x[1], reverse=True)[:8]
+          shown_total = sum(v for _, v in items)
+
+          bar_x, bar_y, bar_w, bar_h = 24, 52, 302, 10
+          bar_rects = []
+          cur_x = bar_x
+          for idx, (name, val) in enumerate(items):
+              w = (val / shown_total) * bar_w
+              if idx == len(items) - 1:
+                  w = (bar_x + bar_w) - cur_x
+              color = COLORS.get(name, "#ff4d5a")
+              bar_rects.append(f'<rect x="{cur_x:.2f}" y="{bar_y}" width="{max(w, 0):.2f}" height="{bar_h}" fill="{color}"/>')
+              cur_x += w
+
+          rows = (len(items) + 1) // 2
+          height = max(160, 82 + rows * 22 + 12)
+          legend_nodes = []
+          for idx, (name, val) in enumerate(items):
+              pct = (val / grand_total) * 100
+              col = idx % 2
+              row = idx // 2
+              lx = 24 + col * 156
+              ly = 82 + row * 22
+              color = COLORS.get(name, "#ff4d5a")
+              safe = html.escape(name)
+              legend_nodes.append(
+                  f'<g transform="translate({lx},{ly})">'
+                  f'<circle cx="5" cy="5" r="5" fill="{color}"/>'
+                  f'<text x="15" y="9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" fill="#f0f6fc">{safe} {pct:.2f}%</text>'
+                  f'</g>'
+              )
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="350" height="{height}" viewBox="0 0 350 {height}" role="img" aria-label="Most Used Languages">
+            <defs>
+              <clipPath id="bar-clip">
+                <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5"/>
+              </clipPath>
+            </defs>
+            <rect x="0.5" y="0.5" width="349" height="{height - 1}" rx="12" fill="#0d1117" stroke="#ff1e2d" stroke-width="1"/>
+            <text x="24" y="34" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#ff1e2d">Most Used Languages</text>
+            <g clip-path="url(#bar-clip)">
+              {''.join(bar_rects)}
+            </g>
+            {''.join(legend_nodes)}
+          </svg>
+          '''
+
+          with open("profile/top-langs.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
+          print("Updated profile/top-langs.svg with:", [(k, round(v / grand_total * 100, 2)) for k, v in items])
+          PY
 
       - name: Generate Streak Stats card
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: "user=${{ github.repository_owner }}&background=0d1117&border=dc143c&stroke=dc143c&ring=ff2a2a&fire=ff2a2a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff2a2a&sideLabels=e6edf3&dates=8b949e"
+          options: "user=${{ github.repository_owner }}&background=0d1117&border=ff1e2d&stroke=ff1e2d&ring=ff1e2d&fire=ff4d5a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d5a&sideLabels=ff4d5a&dates=cbd5e1&border_radius=12"
           path: profile/streak.svg
 
       - name: Commit updated cards
