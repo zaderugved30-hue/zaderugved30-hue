@@ -41,33 +41,14 @@
 | [**FraudShield PS2**](https://github.com/zaderugved30-hue/FraudShield-PS2) | Real-time UPI fraud detection pipeline | Kafka, Spark, XGBoost |
 
 ### 🛠️ Core Stack
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,mysql,postgres,mongodb,redis,kafka,docker,aws,linux,git,github,vscode&theme=dark&perline=12" alt="Core Engineering, Databases and Cloud Stack" />
+  <img src="https://skillicons.dev/icons?i=py,mysql,postgres,mongodb,kafka,docker,aws,linux,git,github,vscode,bash&theme=dark&perline=12" alt="Core Engineering, Databases and Cloud Logos" />
 </p>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,flask,fastapi,r,anaconda,bash,githubactions&theme=dark&perline=12" alt="ML, Frameworks and Automation Stack" />
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,flask,fastapi,anaconda,githubactions&theme=dark&perline=12" alt="ML Frameworks and Automation Logos" />
 </p>
-
-**Data, Big Data & Notebooks**
 <p align="left">
-  <img src="https://img.shields.io/badge/Google%20Colab-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-0D1117?style=for-the-badge&logo=apachespark&logoColor=E25A1C" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/Apache%20Hadoop-0D1117?style=for-the-badge&logo=apachehadoop&logoColor=FFCC00" alt="Apache Hadoop" />
-  <img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-</p>
-
-**ML & Analytics Tools**
-<p align="left">
-  <img src="https://img.shields.io/badge/XGBoost-FF1E2D?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Power%20Query%20%26%20VBA-217346?style=for-the-badge" alt="Power Query and VBA" />
-  <img src="https://img.shields.io/badge/Matplotlib%20%26%20Seaborn-11557C?style=for-the-badge" alt="Matplotlib and Seaborn" />
-  <img src="https://img.shields.io/badge/Statistics-FF1E2D?style=for-the-badge" alt="Statistics" />
+  <img src="./assets/analyst-stack.svg?v=1" height="48" alt="Google Colab, Apache Spark, Jupyter, Pandas, NumPy, Matplotlib, Seaborn, Statistics, Excel, Power BI, XGBoost and Streamlit" />
 </p>
 
 <p align="center">
@@ -77,7 +58,7 @@
 ### 📊 GitHub Analytics
 <p align="center">
   <img src="./profile/stats.svg" height="160" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" height="160" alt="Top Languages" />
+  <img src="./profile/top-langs.svg" height="160" alt="Most Used Languages" />
 </p>
 <p align="center">
   <img src="./profile/streak.svg" height="160" alt="GitHub Streak" />
