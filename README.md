@@ -43,10 +43,10 @@
 ### 🛠️ Core Stack
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,mysql,postgres&theme=dark" height="48" alt="Python, MySQL, PostgreSQL" />
-  <img src="./assets/analyst-stack.svg?v=2" height="48" alt="Excel, Power BI, Statistics, Pandas, NumPy, Matplotlib, Seaborn" />
+  <img src="./assets/analyst-stack.svg?v=4" height="48" alt="Excel, Power BI, Statistics, Pandas, NumPy, Matplotlib, Seaborn, Slack" />
 </p>
 <p align="left">
-  <img src="./assets/ml-tools.svg?v=1" height="48" alt="PySpark, XGBoost, Streamlit, Jupyter, Google Colab" />
+  <img src="./assets/ml-tools.svg?v=3" height="48" alt="PySpark, XGBoost, Streamlit, Jupyter" />
   <img src="https://skillicons.dev/icons?i=sklearn,git,vscode&theme=dark" height="48" alt="Scikit-learn, Git, VS Code" />
 </p>
 
