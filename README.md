@@ -42,17 +42,12 @@
 
 ### 🛠️ Core Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,mysql,postgres,mongodb,kafka,docker,aws,linux,git,github,vscode,bash&theme=dark&perline=12" alt="Core Engineering, Databases and Cloud Logos" />
+  <img src="https://skillicons.dev/icons?i=py,mysql,postgres&theme=dark" height="48" alt="Python, MySQL, PostgreSQL" />
+  <img src="./assets/analyst-stack.svg?v=2" height="48" alt="Excel, Power BI, Statistics, Pandas, NumPy, Matplotlib, Seaborn" />
 </p>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,flask,fastapi,anaconda,githubactions&theme=dark&perline=12" alt="ML Frameworks and Automation Logos" />
-</p>
-<p align="left">
-  <img src="./assets/analyst-stack.svg?v=1" height="48" alt="Google Colab, Apache Spark, Jupyter, Pandas, NumPy, Matplotlib, Seaborn, Statistics, Excel, Power BI, XGBoost and Streamlit" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zaderugved30-hue/zaderugved30-hue/main/assets/red-border.svg?v=2" width="100%" alt="Animated Red Border" />
+  <img src="./assets/ml-tools.svg?v=1" height="48" alt="PySpark, XGBoost, Streamlit, Jupyter, Google Colab" />
+  <img src="https://skillicons.dev/icons?i=sklearn,git,vscode&theme=dark" height="48" alt="Scikit-learn, Git, VS Code" />
 </p>
 
 ### 📊 GitHub Analytics
