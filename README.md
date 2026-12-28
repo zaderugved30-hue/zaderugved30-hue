@@ -16,7 +16,7 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rugvedzade@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-FF1E2D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="YOUR_PORTFOLIO_URL" target="_blank">
+<a href="https://zaderugved30-hue.github.io/Portfolio_RZ-/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF1E2D" alt="Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=zaderugved30-hue&label=PROFILE+VIEWS&color=FF1E2D&style=for-the-badge" alt="Profile Views" />
