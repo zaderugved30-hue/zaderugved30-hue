@@ -41,7 +41,7 @@
 | :--- | :--- | :--- |
 | [**MarginPulse 360**](https://github.com/zaderugved30-hue/MarginPulse-360) | E-commerce financial analytics workbook (50k records, 30 live KPIs) | Excel, Power Query, VBA |
 | [**UPI Recon Engine**](https://github.com/zaderugved30-hue/upi-recon-engine) | Automated payment gateway & settlement reconciliation | Python, SQL, Excel |
-| [**FraudShield PS2**](https://github.com/zaderugved30-hue/FraudShield-PS2) | Real-time UPI fraud detection pipeline | Kafka, Spark, XGBoost |
+| [**SwiftMargin**](https://github.com/zaderugved30-hue/SwiftMargin) | Quick commerce profitability & dark store intelligence (100k orders, 12 stores) | PostgreSQL, SQL, Power BI, DAX |
 
 ### 🛠️ Core Stack
 <p align="left">
